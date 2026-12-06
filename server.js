@@ -13,7 +13,7 @@ const server = http.createServer((req, res) => {
 
         res.end(JSON.stringify({
             nombre: "Asher Frederick Mash Pineda",
-            cancion_favorita: "Adam Guerrero - Burbuja Temporal"
+            album_favorito: "Ultra Sodade - 2025"
         }, null, 2));
 
     } else {
